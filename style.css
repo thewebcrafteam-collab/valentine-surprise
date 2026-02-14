@@ -1,0 +1,113 @@
+/* Background Gradient */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  background: rgba(255,255,255,0.15);
+  padding: 40px;
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 30px rgba(255,0,100,0.4);
+}
+
+.question {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Input */
+input {
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  width: 250px;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Love Button */
+.love-btn {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 50px;
+  background: #ff4d6d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ff4d6d;
+  transition: 0.3s;
+}
+
+.love-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #ff1e56;
+}
+
+/* Messages */
+#errorMsg {
+  color: yellow;
+  font-weight: bold;
+}
+
+#hintMsg {
+  color: white;
+}
+
+#attemptMsg {
+  color: pink;
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+}
+
+.popup-content {
+  background: pink;
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 10px #ff4d6d; }
+  to { box-shadow: 0 0 30px #ff1e56; }
+}
+
+/* Floating Hearts */
+.hearts::before,
+.hearts::after {
+  content: "💖 💕 💘 💝 💗 😘";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  animation: float 20s linear infinite;
+  font-size: 30px;
+  opacity: 0.3;
+}
+
+@keyframes float {
+  from { transform: translateY(100%); }
+  to { transform: translateY(-100%); }
+}

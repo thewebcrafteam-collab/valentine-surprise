@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentines Special 💖</title>
+<link rel="stylesheet" href="css/animations.css">
+<style>
+
+/* Background */
+
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:sans-serif;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+  overflow:hidden;
+}
+
+/* Floating hearts */
+
+body::before{
+  content:"💖 💕 💘 😘 💝 💗";
+  position:absolute;
+  width:100%;
+  height:100%;
+  font-size:35px;
+  opacity:0.25;
+  animation:float 20s linear infinite;
+}
+
+@keyframes float{
+  from{transform:translateY(100%);}
+  to{transform:translateY(-100%);}
+}
+
+/* Container */
+
+.container{
+  text-align:center;
+  background:rgba(255,255,255,0.15);
+  padding:40px;
+  border-radius:25px;
+  backdrop-filter:blur(15px);
+}
+
+/* Input */
+
+input{
+  padding:12px;
+  border-radius:20px;
+  border:none;
+  width:250px;
+  text-align:center;
+}
+
+/* Button */
+
+.love-btn{
+  margin-top:15px;
+  padding:12px 25px;
+  border:none;
+  border-radius:40px;
+  background:#ff4d6d;
+  color:white;
+  cursor:pointer;
+}
+
+.popup{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  display:none;
+  justify-content:center;
+  align-items:center;
+  background:rgba(0,0,0,0.6);
+}
+
+.popup-box{
+  background:pink;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>What is my name my dear wife Charitha? 💖</h2>
+
+<input id="answer">
+
+<br>
+
+<button class="love-btn" onclick="checkAnswer()">
+❤️ Submit ❤️
+</button>
+
+<p id="msg"></p>
+
+</div>
+
+<!-- Success Popup -->
+
+<div id="popup1" class="popup">
+  <div class="popup-box">
+    <h2>Ohh correct maaa! 💖<br>next adugu veddama ?</h2>
+    <button class="love-btn" onclick="openConfirm()">
+      Love you nanna ❤️
+    </button>
+  </div>
+</div>
+
+<!-- Confirm Popup -->
+
+<div id="popup2" class="popup">
+  <div class="popup-box">
+    <h2>Next step ki ready naa maa? ❤️</h2>
+    <button class="love-btn" onclick="goNext()">
+      Haa ready nanna ❤️
+    </button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

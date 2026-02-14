@@ -1,0 +1,50 @@
+body{
+    margin:0;
+    height:100vh;
+    background: linear-gradient(135deg,#ff9ad5,#ff6ec7,#ffc1e3);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    font-family:cursive;
+    overflow:hidden;
+}
+
+/* TITLE */
+.title{
+    font-size:42px;
+    color:white;
+    text-shadow:0 0 25px pink;
+    margin-bottom:30px;
+}
+
+/* HEART GAME AREA */
+.heart-container{
+    width:550px;
+    display:grid;
+    grid-template-columns:repeat(5,100px);
+    gap:15px;
+    justify-content:center;
+}
+
+/* CARD STYLE */
+.card{
+    width:100px;
+    height:100px;
+    background:linear-gradient(145deg,#ff4da6,#ff99cc);
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 0 15px pink;
+    transition:.3s;
+}
+
+/* HOVER */
+.card:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 25px red;
+}

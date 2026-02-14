@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Surprises For You 💖</title>
+  <link rel="stylesheet" href="../css/surprises.css">
+</head>
+
+<body>
+
+  <!-- Page Title -->
+  <h1 class="title">
+    Surprises for you maa ❤️
+  </h1>
+
+  <!-- Surprise Cards Container -->
+  <div class="surprise-container">
+
+    <!-- Surprise 1 : Matching Game -->
+    <div class="card active" onclick="openGame()">
+      ❤️ Matching Game
+    </div>
+
+    <!-- Surprise 2 : Memory Book (Locked Initially) -->
+   <div id="task2" class="card locked" onclick="openMemory()">
+  📖 Mana Memories
+</div>
+
+
+    <!-- Surprise 3 : Flowers & IceCream (Locked Initially) -->
+    <div id="task3" class="card locked" onclick="openFinal()">
+  🌹 Flowers & IceCream
+</div>
+
+
+
+  </div>
+
+  <script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    const task1Done = localStorage.getItem("task1Completed");
+    const task2Done = localStorage.getItem("task2Completed");
+
+    const task2 = document.getElementById("task2");
+    const task3 = document.getElementById("task3");
+
+    if (task1Done === "true") {
+        task2.classList.remove("locked");
+        task2.classList.add("active");
+        task2.style.pointerEvents = "auto";
+    }
+
+    if (task2Done === "true") {
+        task3.classList.remove("locked");
+        task3.classList.add("active");
+        task3.style.pointerEvents = "auto";
+    }
+
+});
+function openGame(){
+    window.location.href = "matching.html";
+}
+
+function openMemory(){
+    window.location.href = "memorybook.html";
+}
+function openFinal(){
+    window.location.href = "finalstage.html";
+}
+
+
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(to right,#ff758c,#ff7eb3);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    font-family:'Segoe UI';
+    overflow:hidden;
+}
+
+h1{
+    font-size:40px;
+    color:white;
+}
+
+.ring{
+    font-size:60px;
+    margin:20px;
+}
+
+.buttons{
+    margin-top:20px;
+}
+
+button{
+    padding:12px 30px;
+    margin:10px;
+    font-size:18px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+#yesBtn{
+    background:gold;
+    animation:glow 1s infinite alternate;
+}
+
+@keyframes glow{
+    from{box-shadow:0 0 10px gold;}
+    to{box-shadow:0 0 25px yellow;}
+}
+
+#noBtn{
+    background:#444;
+    color:white;
+    position:relative;
+}

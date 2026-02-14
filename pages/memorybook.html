@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Our Memories 💖</title>
+<link rel="stylesheet" href="../css/memorybook.css">
+</head>
+
+<body>
+
+<div class="book">
+
+    <!-- Cover -->
+    <div class="page cover active" id="cover">
+
+        <h1>Charitha ❤️ Balaji</h1>
+        <button onclick="openBook()">Open Our Story</button>
+    </div>
+
+    <!-- Page 1 -->
+    <div class="page" id="page1">
+        <img src="../assets/images/photos/photo1.jpeg">
+        <p>Antha cute ga unnav maaa naa muddula srimathigaru 😘</p>
+        <h3>Maaa naku oka maata cheppal anukunte am cheptav?</h3>
+        <div class="options">
+            <button onclick="checkAnswer(1,'A')">Love you nanna</button>
+            <button onclick="checkAnswer(1,'B')">Hate you</button>
+            <button onclick="checkAnswer(1,'C')">Poo raa sunta</button>
+            <button onclick="checkAnswer(1,'D')">A and C</button>
+        </div>
+    </div>
+
+    <!-- Page 2 -->
+    <div class="page" id="page2">
+        <img src="../assets/images/photos/photo2.jpeg">
+        <p>Nenu ee photo anni sarlu chusina chudali anipistundi maaa 😘</p>
+        <h3>Maaa ee saree avari kosam kattukunnav?</h3>
+        <div class="options">
+            <button onclick="checkAnswer(2,'A')">Neekosam</button>
+            <button onclick="checkAnswer(2,'B')">Husband</button>
+            <button onclick="checkAnswer(2,'C')">Nanna</button>
+            <button onclick="checkAnswer(2,'D')">Srivaru</button>
+        </div>
+    </div>
+
+    <!-- Page 3 -->
+    <div class="page" id="page3">
+        <img src="../assets/images/photos/photo6.jpeg">
+        <p>Ee situation ayithe nenu marchipolenu maa..ide kada mana first and best memory ❤️</p>
+        <h3>Idi a temple and ikkada nenu oka thing chesa anti? 😂</h3>
+        <div class="options">
+            <button onclick="checkAnswer(3,'A')">Ammavari temple and Kiss 😘</button>
+            <button onclick="checkAnswer(3,'B')">Ammavari temple and nothing</button>
+            <button onclick="checkAnswer(3,'C')">gurthuledu nanna</button>
+            <button onclick="checkAnswer(3,'D')">none</button>
+        </div>
+    </div>
+
+    <!-- Page 4 -->
+    <div class="page" id="page4">
+        <img src="../assets/images/photos/photo8.jpeg">
+        <p>Manam husband and wife ayyina roju maaa 😘</p>
+        <h3>Date cheppu maa?</h3>
+        <div class="options">
+            <button onclick="checkAnswer(4,'A')">19/10/2025</button>
+            <button onclick="checkAnswer(4,'B')">20/10/2025</button>
+            <button onclick="checkAnswer(4,'C')">18/10/2025</button>
+            <button onclick="checkAnswer(4,'D')">gurthuledu nanna</button>
+        </div>
+    </div>
+
+    <!-- Page 5 -->
+    <div class="page" id="page5">
+        <img src="../assets/images/photos/photo7.jpeg">
+        <p>Maa manam kuda same radhakrishna lagane untam kada maaa ❤️</p>
+        <h3>Naaa name anti? 😂</h3>
+        <div class="options">
+            <button onclick="checkAnswer(5,'A')">Balaji</button>
+            <button onclick="checkAnswer(5,'B')">Sunta</button>
+            <button onclick="checkAnswer(5,'C')">Srivaru</button>
+            <button onclick="checkAnswer(5,'D')">Nanna</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="../js/memorybook.js"></script>
+</body>
+</html>

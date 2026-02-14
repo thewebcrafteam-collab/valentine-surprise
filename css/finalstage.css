@@ -1,0 +1,43 @@
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(to right,#ff9a9e,#fecfef);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* Floating hearts */
+.hearts::before{
+    content:"❤️ 💕 💖 💗 💘";
+    position:absolute;
+    font-size:30px;
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(100vh);}
+    100%{transform:translateY(-100vh);}
+}
+
+.center-box{
+    text-align:center;
+}
+
+h1{
+    opacity:0;
+    transition:opacity 1s;
+}
+
+button{
+    padding:12px 25px;
+    background:#ff4081;
+    color:white;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    margin-top:20px;
+    display:none;
+}
